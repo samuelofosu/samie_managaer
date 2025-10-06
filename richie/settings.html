@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Lumora Tech — Settings</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+<script defer src="js/layout.js"></script>
+<script defer src="js/script.js"></script>
+</head>
+<body data-page="settings">
+<div class="app">
+<aside id="sidebar" class="sidebar"></aside>
+<main class="main">
+<header id="topbar" class="topbar"></header>
+<section class="content">
+<h1>Settings</h1>
+<div class="settings-grid">
+<div class="profile-card">
+<div class="profile-pic-wrap">
+<img id="profilePic" src="" alt="Profile" />
+</div>
+<div class="profile-controls">
+<input id="profileNameInput" placeholder="Your name" />
+<label class="small-upload">
+<input id="profileUpload" type="file" accept="image/*" hidden>
+Upload profile picture
+</label>
+<button id="saveProfileBtn" class="btn">Save</button>
+</div>
+</div>
+
+
+<div class="other-settings">
+<h3>Appearance</h3>
+<div class="row">
+<label>
+<input id="darkModeToggle" type="checkbox" /> Dark mode (optional)
+</label>
+</div>
+</div>
+</div>
+</section>
+</main>
+</div>
+</body>
+</html>
